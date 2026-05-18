@@ -113,12 +113,6 @@ go run .
 
 Connect with a Bedrock client to `localhost:19132` and you should see `<name> joined the server.` in chat.
 
-## Roadmap
-
-- v0.1 — `player.Handler` coverage (current).
-- v0.2 — `world.Handler` (entity spawn, explosions, fire spread, liquids, etc.).
-- v0.3 — `inventory.Handler` (take, place, drop).
-
 ## License
 
 MIT
