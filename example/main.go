@@ -31,6 +31,10 @@ func main() {
 	srv := conf.New()
 	srv.CloseOnProgramEnd()
 
+	dfplugin.InstallWorld(srv.World())
+	dfplugin.InstallWorld(srv.Nether())
+	dfplugin.InstallWorld(srv.End())
+
 	srv.Listen()
 	for p := range srv.Accept() {
 		dfplugin.Install(p)
